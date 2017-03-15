@@ -108,7 +108,7 @@ Messages
 
 Global evaluation
 -----------------
-Your code has been rated at 4.58/10 (previous run: 4.58/10, +0.00)```
+Your code has been rated at 4.58/10 (previous run: 4.58/10, +0.00)
 
 
 
