@@ -1,4 +1,4 @@
-``````````Welcome to the dsa wiki!
+Welcome to the dsa wiki!
 
 The first file is the basic structure of a linkedlist
 It has a few problems and according to pylint, it needs a few improvements.
